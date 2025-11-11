@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crazy Fries | Rasa Gila, Mood Naik</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a2d9d5a64b.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .fade-up {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.8s ease-out;
+      }
+      .fade-up.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* efek kentang jatuh */
+      #hero {
+        position: relative;
+        overflow: hidden;
+      }
+      .kentang {
+        position: absolute;
+        width: 60px;
+        opacity: 0.8;
+        pointer-events: none;
+        z-index: 1;
+        transition: transform 0.1s linear;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-900 text-white font-sans">
+    <!-- Navbar -->
+    <header
+      class="flex justify-between items-center px-8 py-5 bg-gray-900 fixed w-full top-0 z-50"
+    >
+      <div class="flex items-center gap-3">
+        <img
+          src="img/Logo.png"
+          alt="Crazy Fries"
+          class="w-12 h-12 rounded-full"
+        />
+        <div>
+          <h1 class="text-xl font-bold">Crazy Fries</h1>
+          <p class="text-sm text-gray-400">Rasa Gila, Mood Naik</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-8 text-gray-300">
+        <a href="#hero" class="hover:text-yellow-400">Menu</a>
+        <a href="#about" class="hover:text-yellow-400">About</a>
+        <a href="#contact" class="hover:text-yellow-400">Contact</a>
+      </nav>
+      <a
+        href="#order"
+        class="bg-yellow-400 text-black font-semibold px-5 py-2 rounded-full hover:bg-yellow-500"
+      >
+        Order Sekarang
+      </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="hero"
+      class="pt-32 pb-20 px-8 md:px-20 flex flex-col md:flex-row items-center justify-between gap-10 bg-gray-900 relative"
+    >
+      <div class="max-w-xl fade-up z-10">
+        <span
+          class="bg-yellow-100 text-gray-800 text-sm font-semibold px-3 py-1 rounded-full"
+          >NEW • Street Snack</span
+        >
+        <h2 class="text-5xl font-extrabold mt-6 leading-tight">
+          Laper Abis Kuliah? <br />
+          <span class="text-yellow-400">Crazy Fries</span> Dulu Lah 🔥
+        </h2>
+        <p class="mt-5 text-gray-300">
+          Kentang goreng premium buat nemenin waktu nongkrong lo. BBQ nendang
+          atau saus keju yang meleleh — pilih tim lo dan rasain sensasinya.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a
+            href="#menu"
+            class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded-full hover:bg-yellow-500 transition"
+            >Lihat Rasa Lo Sekarang</a
+          >
+          <a
+            href="https://wa.me/6281234567890"
+            target="_blank"
+            class="border border-gray-600 text-gray-300 px-6 py-3 rounded-full hover:bg-gray-800 transition"
+            >Order via WhatsApp</a
+          >
+        </div>
+        <div class="mt-6 text-sm text-gray-400 flex gap-10">
+          <div>
+            <p class="font-semibold text-white">Open</p>
+            <p>Senin–Sabtu • 10:00–22:00</p>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Lokasi</p>
+            <p>Telkom University</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up delay-200 z-10">
+        <img
+          src="img/hero-fries.jpeg"
+          alt="Crazy Fries"
+          class="rounded-2xl shadow-lg w-[500px]"
+        />
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section
+      id="about"
+      class="py-20 px-8 md:px-20 bg-gray-800 text-center fade-up"
+    >
+      <h2 class="text-4xl font-bold mb-6">Tentang Crazy Fries</h2>
+      <p class="max-w-2xl mx-auto text-gray-300">
+        Crazy Fries lahir dari ide simpel: bikin kentang goreng yang bukan cuma
+        enak, tapi juga ngangkat mood lo. Semua bahan kami premium, digoreng
+        fresh, dan disajikan dengan pilihan saus yang ngangenin.
+      </p>
+      <div class="mt-10 flex justify-center gap-8 flex-wrap">
+        <div class="bg-gray-700 p-6 rounded-2xl w-72">
+          <i class="fa-solid fa-fire text-yellow-400 text-3xl mb-3"></i>
+          <h3 class="font-bold mb-2">Rasa Nendang</h3>
+          <p class="text-gray-400 text-sm">
+            Saus BBQ dan keju khas kami bikin lo nagih di gigitan pertama.
+          </p>
+        </div>
+        <div class="bg-gray-700 p-6 rounded-2xl w-72">
+          <i class="fa-solid fa-seedling text-yellow-400 text-3xl mb-3"></i>
+          <h3 class="font-bold mb-2">Bahan Berkualitas</h3>
+          <p class="text-gray-400 text-sm">
+            Cuma pakai kentang pilihan dan saus racikan fresh setiap hari.
+          </p>
+        </div>
+        <div class="bg-gray-700 p-6 rounded-2xl w-72">
+          <i class="fa-solid fa-clock text-yellow-400 text-3xl mb-3"></i>
+          <h3 class="font-bold mb-2">Cepat & Fresh</h3>
+          <p class="text-gray-400 text-sm">
+            Pesanan digoreng langsung — no soggy fries allowed!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#2a2a2a] text-white py-16">
+      <div
+        class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <!-- Text -->
+        <div>
+          <h2 class="text-3xl font-bold mb-4">Tongkrongan Lo, Rasa Lo</h2>
+          <p class="text-gray-300 mb-6">
+            Crazy Fries bukan cuma camilan. Ini ritual anak nongkrong. Bawa satu
+            porsi, dan ruas obrolan bakal tambah hidup.
+          </p>
+          <a
+            href="https://instagram.com/crazyfries.id"
+            class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold"
+          >
+            Follow @crazyfries.id
+          </a>
+        </div>
+
+        <!-- Image Grid -->
+        <div class="grid grid-cols-2 gap-4">
+          <img
+            src="img/tongkrongan1.jpg"
+            alt="Foto Nongkrong"
+            class="rounded-xl object-cover w-full h-48"
+          />
+          <img
+            src="img/tongkrongan2.jpg"
+            alt="Foto Nongkrong"
+            class="rounded-xl object-cover w-full h-48"
+          />
+          <img
+            src="img/tongkrongan3.jpg"
+            alt="Foto Nongkrong"
+            class="rounded-xl object-cover w-full h-48"
+          />
+          <img
+            src="img/tongkrongan4.jpg"
+            alt="Foto Nongkrong"
+            class="rounded-xl object-cover w-full h-48"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section
+      id="menu"
+      class="py-20 px-8 md:px-20 bg-gray-900 text-center fade-up"
+    >
+      <h2 class="text-4xl font-bold mb-6">Menu Favorit</h2>
+      <p class="max-w-xl mx-auto text-gray-400 mb-10">
+        Pilih rasa favorit lo dan nikmatin sensasi gila dari setiap gigitan!
+      </p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-800 p-6 rounded-2xl">
+          <img
+            src="img/bbq-fries.jpg"
+            class="rounded-xl mb-4"
+            alt="BBQ Fries"
+          />
+          <h3 class="font-bold text-yellow-400 mb-2">BBQ Fries</h3>
+          <p class="text-gray-400 text-sm">
+            Rasa smoky gurihnya bikin lo pengen nambah terus.
+          </p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-2xl">
+          <img
+            src="img/bbq-fries.jpg"
+            class="rounded-xl mb-4"
+            alt="Cheese Lovers"
+          />
+          <h3 class="font-bold text-yellow-400 mb-2">Cheese Lovers</h3>
+          <p class="text-gray-400 text-sm">
+            Lelehan keju creamy yang meleleh di mulut.
+          </p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-2xl">
+          <img
+            src="img/bbq-fries.jpg"
+            class="rounded-xl mb-4"
+            alt="Spicy Fries"
+          />
+          <h3 class="font-bold text-yellow-400 mb-2">Spicy Fries</h3>
+          <p class="text-gray-400 text-sm">Pedasnya nampol tapi nagih!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Baru -->
+    <section
+      id="order"
+      class="py-20 px-8 md:px-20 bg-gray-800 text-center fade-up"
+    >
+      <h2 class="text-3xl font-bold mb-4">Siap Gila Bareng Crazy Fries?</h2>
+      <p class="text-gray-300 mb-8">
+        Langsung order via WhatsApp atau follow IG biar gak ketinggalan promo
+        dan varian baru.
+      </p>
+      <div class="flex flex-wrap justify-center gap-6">
+        <a
+          href="https://wa.me/6281234567890"
+          target="_blank"
+          class="bg-yellow-400 text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition"
+          >Order via WhatsApp</a
+        >
+        <a
+          href="https://instagram.com/crazyfries.id"
+          target="_blank"
+          class="border border-gray-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-gray-900 transition"
+          >Kunjungi Instagram</a
+        >
+      </div>
+    </section>
+
+    <footer
+      class="bg-gray-900 py-6 px-8 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm"
+    >
+      <div class="flex items-center gap-3 mb-4 md:mb-0">
+        <div
+          class="bg-yellow-400 text-black font-bold rounded-full w-10 h-10 flex items-center justify-center"
+        >
+          CF
+        </div>
+        <div>
+          <p class="font-semibold text-white">Crazy Fries</p>
+          <p>Rasa Gila, Mood Naik.</p>
+        </div>
+      </div>
+      <div class="flex gap-6">
+        <a
+          href="https://instagram.com/crazyfries.id"
+          target="_blank"
+          class="hover:text-yellow-400"
+          >Instagram</a
+        >
+        <a href="#" class="hover:text-yellow-400">TikTok</a>
+        <a
+          href="https://wa.me/6281234567890"
+          target="_blank"
+          class="hover:text-yellow-400"
+          >WhatsApp</a
+        >
+      </div>
+      <p class="mt-4 md:mt-0 text-gray-500 text-xs">
+        © 2025 Crazy Fries — Made for campus cravings.
+      </p>
+    </footer>
+
+    <script>
+      // animasi scroll
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add("show");
+        });
+      });
+      document.querySelectorAll(".fade-up").forEach((el) => observer.observe(el));
+
+      // efek kentang jatuh
+      const hero = document.getElementById("hero");
+
+      function buatKentang() {
+        const kentang = document.createElement("img");
+        kentang.src = "img/kentang.png"; // ganti sesuai lokasi file gambar kamu
+        kentang.className = "kentang";
+        kentang.style.left = Math.random() * window.innerWidth + "px";
+        kentang.style.top = "-100px";
+        hero.appendChild(kentang);
+
+        let y = 0;
+        const speed = 2 + Math.random() * 3;
+
+        const jatuh = setInterval(() => {
+          y += speed;
+          kentang.style.transform = `translateY(${y}px) rotate(${y * 2}deg)`;
+
+          if (y > window.innerHeight) {
+            clearInterval(jatuh);
+            kentang.remove();
+          }
+        }, 16);
+      }
+
+      setInterval(buatKentang, 500);
+    </script>
+  </body>
+</html>
